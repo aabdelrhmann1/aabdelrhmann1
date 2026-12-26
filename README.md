@@ -20,26 +20,12 @@ Computer science student building backend systems and AI-powered human movement 
 
 ## 🛠 Projects
 
-### 🏋️ AI Exercise & Posture Analysis
-Analyzes exercise images and videos to assess movement quality and posture.
-- Extracts body landmarks and calculates joint angles
-- Classifies posture and tracks rep phases
-
-`Python` `MediaPipe` `OpenPose` `OpenCV`
-
 ### 🎯 Flexi: Smart Fitness Anywhere
 A fitness concept for training anywhere with AI-based exercise assessment.
 - Real-time posture monitoring
 - Coach-defined rules with automated feedback from body angles
 
 `Python` `Computer Vision` `Backend APIs`
-
-### 🧩 Pose Estimation Utilities
-Reusable modules for pose analysis.
-- One landmark extraction interface for images and video
-- Body-angle calculation utilities
-
-`Python` `MediaPipe`
 
 ## 📫 Connect with Me
 [![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:abdelrhman.a.abdelghaffar@gmail.com)
