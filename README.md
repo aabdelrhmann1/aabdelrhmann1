@@ -66,5 +66,5 @@ Reusable modules for pose analysis and body-angle calculations.
 ---
 
 ### 📫 Connect with Me
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:abdelrhman.a.abdelghaffar@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/yourusername)
