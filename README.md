@@ -10,6 +10,7 @@ Focused on Python, Flask, Computer Vision, and data-driven systems — especiall
 ---
 
 ### 🚀 Skills & Tools
+![JavaScript](https://shields.io)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
